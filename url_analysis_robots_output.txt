@@ -1,0 +1,35 @@
+===== URL ANALYSIS + robots.txt CHECK =====
+
+URL: https://edition.cnn.com/2025/12/22/media/60-minutes-cecot-bari-weiss-canada-global-tv?iid=cnn_buildContentRecirc_end_recirc&recs_exp=most-popular-article-end&tenant_id=popular.en
+  TLD: com
+  Domain: cnn
+  Subdomain: edition
+  Port: (default)
+  Path: /2025/12/22/media/60-minutes-cecot-bari-weiss-canada-global-tv
+  File name: 60-minutes-cecot-bari-weiss-canada-global-tv
+  Query pairs: {'iid': 'cnn_buildContentRecirc_end_recirc', 'recs_exp': 'most-popular-article-end', 'tenant_id': 'popular.en'}
+  robots.txt: https://edition.cnn.com/robots.txt
+    Could not fetch robots.txt: URL error: [Errno 101] Network is unreachable
+
+URL: https://www.nhm.ac.uk/visit/exhibitions/wildlife-photographer-of-the-year.html
+  TLD: ac.uk
+  Domain: nhm
+  Subdomain: www
+  Port: (default)
+  Path: /visit/exhibitions/wildlife-photographer-of-the-year.html
+  File name: wildlife-photographer-of-the-year.html
+  Query pairs: (none)
+  robots.txt: https://www.nhm.ac.uk/robots.txt
+    Could not fetch robots.txt: URL error: [Errno 101] Network is unreachable
+
+URL: https://is-web.hevra.haifa.ac.il/images/2025_SEM._aa.pdf
+  TLD: ac.il
+  Domain: haifa
+  Subdomain: is-web.hevra
+  Port: (default)
+  Path: /images/2025_SEM._aa.pdf
+  File name: 2025_SEM._aa.pdf
+  Query pairs: (none)
+  robots.txt: https://is-web.hevra.haifa.ac.il/robots.txt
+    Could not fetch robots.txt: URL error: [Errno 111] Connection refused
+
